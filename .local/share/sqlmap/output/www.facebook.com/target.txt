@@ -1,0 +1,1 @@
+https://www.facebook.com/share/1GD7WtarAz/ (GET)  # sqlmap.py -u https://www.facebook.com/share/1GD7WtarAz/ --batch --skip-waf

@@ -1,0 +1,1 @@
+http://targetsite.com/page.php?id=1 (GET)  # sqlmap.py -u http://targetsite.com/page.php?id=1 --random-agent --timeout=15 --proxy=http://127.0.0.1:8080 --batch
